@@ -1,0 +1,23 @@
+# Node / Angular
+node_modules/
+dist/
+.angular/
+npm-debug.log
+
+# Python / Celery / FastAPI
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# Docker
+*.log
+docker-compose.override.yml
